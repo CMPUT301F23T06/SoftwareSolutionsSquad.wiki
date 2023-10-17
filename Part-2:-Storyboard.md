@@ -2,7 +2,6 @@
 
 * The storyboard was constructed using Figma
 * We have frozen the storyboard below
-* The entire team created the issues in group sessions, dividing the work equally
 
 ### Demo
 
