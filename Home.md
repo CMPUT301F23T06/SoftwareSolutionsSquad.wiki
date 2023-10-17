@@ -15,5 +15,15 @@ Welcome to the SoftwareSolutionsSquad wiki!
 ## Meeting Minutes
 
 ## Project Milestones
+* Part 1
+    - [Team](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/blob/main/docs/notes.txt)
+* Part 2
+    - [UML](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/blob/main/docs/notes.txt)
+    - [Storyboard](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/wiki/Part-2:-Storyboard)
+    - [Backlog](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/wiki/Part-2:-Backlog)
+* Part 3
+    - [UML](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/blob/main/docs/notes.txt)
+    - [Storyboard](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/wiki/Part-2:-Storyboard)
+    - [Backlog](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/wiki/Part-2:-Backlog)
 
 ## Misc
