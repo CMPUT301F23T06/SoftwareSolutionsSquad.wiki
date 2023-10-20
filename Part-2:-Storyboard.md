@@ -4,6 +4,7 @@
 * We have frozen the storyboard below
 
 ### Demo
+[Project Prototype](https://www.figma.com/proto/Nh8REWf53DrfJJQOnY50a5/SoftwareSolutionsSquad?type=design&node-id=108-300&t=Q3TYELcvu5OPW29a-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=108%3A300)
 
 ### Storyboard (with prototyping)
 [Link to Figma](https://www.figma.com/file/Nh8REWf53DrfJJQOnY50a5/SoftwareSolutionsSquad?type=design&node-id=0-1&mode=design&t=RawQADbhCTqTo2i5-0)
