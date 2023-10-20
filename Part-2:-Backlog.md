@@ -2,7 +2,7 @@
 
 * Story Points are allocated using Fibonacci sequence (1,2,5,8,13)
 * Risk is assigned using values Low, Medium and High
-* Harsh Kothari was responsible for creating the issues
+* Harsh and Bhagya was responsible for creating the issues
 * The risk and story points were assessed by the whole group through discord
 
 # Issue Records
