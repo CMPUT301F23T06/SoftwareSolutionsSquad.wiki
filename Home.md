@@ -18,7 +18,7 @@ Welcome to the **SoftwareSolutionsSquad** wiki!
 * Part 1
     - [Team](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/blob/main/docs/notes.txt)
 * Part 2
-    - [UML](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/blob/main/docs/notes.txt)
+    - [CRC Cards](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/blob/main/docs/CMPUT_301_Project_Part_2_-_CRC_Cards.pdf)
     - [Storyboard](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/wiki/Part-2:-Storyboard)
     - [Backlog](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/wiki/Part-2:-Backlog)
 * Part 3
