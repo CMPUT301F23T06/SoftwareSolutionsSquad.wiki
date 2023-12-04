@@ -8,3 +8,6 @@
 <img width="277" alt="Screenshot 2023-11-10 at 1 51 47 PM" src="https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/assets/60622922/fba36ebf-eb64-400c-8109-70f6975aed7e">
 <img width="450" alt="Screenshot 2023-11-10 at 1 51 56 PM" src="https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/assets/60622922/0710a99f-c80b-4308-967d-7aff23f08637">
 <img width="219" alt="Screenshot 2023-11-10 at 1 52 02 PM" src="https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/assets/60622922/f61fd711-c6ba-4ec2-a706-301804ef7dc9">
+
+
+![image](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/assets/63824868/59996806-b0eb-42e8-ab6e-b8566f54b869)
