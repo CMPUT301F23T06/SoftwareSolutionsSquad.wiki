@@ -11,3 +11,5 @@
 
 
 ![image](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/assets/63824868/59996806-b0eb-42e8-ab6e-b8566f54b869)
+![image](https://github.com/CMPUT301F23T06/SoftwareSolutionsSquad/assets/63824868/e3c0dd2a-5c6a-4437-96cf-13bc9a2f5da5)
+
